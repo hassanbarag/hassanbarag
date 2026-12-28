@@ -20,7 +20,8 @@ Deterministic LLM pipeline that guarantees valid structured outputs and function
 
 ---
 ### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
-A modular Pac-Man remake built with Python, Pygame, and Pydantic, featuring procedural maze generation, BFS ghost AI, validated JSON configuration, and persistent top-10 highscores.![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+A modular Pac-Man remake built with Python, Pygame, and Pydantic, featuring procedural maze generation, BFS ghost AI, validated JSON configuration, and persistent top-10 highscores.
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Pygame](https://img.shields.io/badge/PYGAME-2B5B84?style=for-the-badge&logo=python&logoColor=white)
 
