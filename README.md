@@ -1,4 +1,3 @@
-
 # Hassan Isse — Junior Software Developer
 
 Software development student at 42 Barcelona with an interest in technology, problem-solving, and continuous learning. Committed to discipline, consistency, and growing through practical experience.
@@ -10,7 +9,7 @@ Software development student at 42 Barcelona with an interest in technology, pro
 
 ## 🚩 Featured Projects
 
-#### [Call Me Maybe](https://github.com/hassanbarag/call-me-maybe) — LLM Constrained Decoding
+### [Call Me Maybe](https://github.com/hassanbarag/call-me-maybe) — LLM Constrained Decoding
 Deterministic LLM pipeline that guarantees valid structured outputs and function calls. Enforces strict type-matching and custom criteria during generation.
 * **Deterministic Decoding**: Ensures output adheres to strict formatting requirements without parsing errors.
 * **Type Enforcement**: Validates structure against custom schema definitions dynamically.
@@ -20,15 +19,15 @@ Deterministic LLM pipeline that guarantees valid structured outputs and function
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 ---
-#### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
+### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
 ull recreation of the classic arcade game: MVC architecture, procedural maze generation, ghost AI with distinct behavioral personalities, and persistent highscores.
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Pygame](https://img.shields.io/badge/PYGAME-2B5B84?style=for-the-badge&logo=python&logoColor=white)
 
---
-#### [Codexion](https://github.com/hassanbarag/codexion) — Multithreading Engine
+---
+### [Codexion](https://github.com/hassanbarag/codexion) — Multithreading Engine
 Highly concurrent operating system simulation. Features shared resource orchestration and CPU scheduling with threads and mutexes to prevent deadlocks.
 
 
@@ -36,7 +35,7 @@ Highly concurrent operating system simulation. Features shared resource orchestr
 
 ---
 
-#### [Fly-In](https://github.com/hassanbarag/fly-in) — Multi-Drone Routing Optimizer
+### [Fly-In](https://github.com/hassanbarag/fly-in) — Multi-Drone Routing Optimizer
 Simulation engine that solves optimal multi-drone routing using Time-Expanded Graphs. Handles pathfinding, collision avoidance, and capacity constraints implemented from scratch.
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -46,7 +45,7 @@ Simulation engine that solves optimal multi-drone routing using Time-Expanded Gr
 
 ---
 
-#### [A-Maze-ing](https://github.com/hassanbarag/A-Maze-ing) — Procedural Maze Generator & Solver
+### [A-Maze-ing](https://github.com/hassanbarag/A-Maze-ing) — Procedural Maze Generator & Solver
 A procedural generation system built on graph theory that creates and solves "perfect" mazes with unique single-path connectivity. It features custom wall hex-encoding and interactive terminal rendering.
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
