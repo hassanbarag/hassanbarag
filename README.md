@@ -20,7 +20,14 @@ Deterministic LLM pipeline that guarantees valid structured outputs and function
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 ---
+#### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
+ull recreation of the classic arcade game: MVC architecture, procedural maze generation, ghost AI with distinct behavioral personalities, and persistent highscores.
 
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Pygame](https://img.shields.io/badge/PYGAME-2B5B84?style=for-the-badge&logo=python&logoColor=white)
+
+--
 #### [Codexion](https://github.com/hassanbarag/codexion) — Multithreading Engine
 Highly concurrent operating system simulation. Features shared resource orchestration and CPU scheduling with threads and mutexes to prevent deadlocks.
 
