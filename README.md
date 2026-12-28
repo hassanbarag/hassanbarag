@@ -20,7 +20,7 @@ Deterministic LLM pipeline that guarantees valid structured outputs and function
 
 ---
 ### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
-A modular Pac-Man remake built with Python, Pygame, and Pydantic, featuring procedural maze generation, BFS ghost AI, validated JSON configuration, and persistent top-10 highscores.
+A Python and Pygame remake of the classic Pac-Man game, featuring 10 procedurally generated levels, Four ghosts with AI-driven behavior that chase Pac-Man or flee when he is powered up., configurable gameplay, and a persistent highscore system.
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
@@ -29,7 +29,6 @@ A modular Pac-Man remake built with Python, Pygame, and Pydantic, featuring proc
 ---
 ### [Codexion](https://github.com/hassanbarag/codexion) — Multithreading Engine
 Highly concurrent operating system simulation. Features shared resource orchestration and CPU scheduling with threads and mutexes to prevent deadlocks.
-
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=&logoColor=white)
 
