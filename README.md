@@ -20,8 +20,7 @@ Deterministic LLM pipeline that guarantees valid structured outputs and function
 
 ---
 ### [Pac-Man](https://github.com/hassanbarag/Pac-Man) — Arcade Game
-ull recreation of the classic arcade game: MVC architecture, procedural maze generation, ghost AI with distinct behavioral personalities, and persistent highscores.
-
+Full recreation of the classic arcade game with procedural mazes, BFS ghost AI, JSON config, and persistent top-10 highscores
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Pygame](https://img.shields.io/badge/PYGAME-2B5B84?style=for-the-badge&logo=python&logoColor=white)
